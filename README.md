@@ -2,6 +2,8 @@
 
 ReproLab is a Python CLI that captures a JSON API response as a regression fixture. Replay the same request after a change to see exactly which fields differ.
 
+![Terminal demo showing ReproLab recording a checkout, catching a price regression, and passing after the fix](docs/reprolab-demo.gif)
+
 ```text
 FAIL: response changed
 $["body"]["total_cents"]: expected 2499, got 2999
